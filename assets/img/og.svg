@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C1322"/>
+      <stop offset="100%" stop-color="#1D2B48"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="48" y="48" width="1104" height="534" rx="20" fill="none" stroke="#FF9F1C" stroke-opacity=".55" stroke-width="2"/>
+  <text x="96" y="170" font-family="Arial,sans-serif" font-size="22" letter-spacing="5" fill="#FF9F1C">INFINITLE NETWORK · INDEPENDENT UAE ROBOTICS HUB</text>
+  <text x="96" y="290" font-family="Georgia,serif" font-size="78" font-weight="600" fill="#FFFFFF">Robos.ae</text>
+  <text x="96" y="370" font-family="Arial,sans-serif" font-size="31" fill="#FEF3C7">UAE robotics directory: companies, research labs, policies, sectors &amp; rules</text>
+  <text x="96" y="510" font-family="Arial,sans-serif" font-size="24" fill="#9FB2D4">English &amp; العربية · Verified sources · Last checked 2026-12-19</text>
+</svg>

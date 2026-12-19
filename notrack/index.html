@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Analytics Opt-Out — Robos.ae</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<main class="section"><div class="container prose">
+  <h1>Analytics opt-out</h1>
+  <p id="st">Setting opt-out preference for this browser...</p>
+  <p><a href="../index.html">Return to Robos.ae</a></p>
+</div></main>
+<script>
+try {
+  localStorage.setItem('infinitle_notrack', '1');
+  document.getElementById('st').textContent = 'Google Analytics tracking is now disabled for Robos.ae on this browser.';
+} catch (e) {
+  document.getElementById('st').textContent = 'Unable to access localStorage in this browser.';
+}
+</script>
+</body>
+</html>
