@@ -71,9 +71,8 @@
     </div></section>
     <section class="section"><div class="container">
       <form id="robos-contact-form" class="contact-form" data-sending="جارٍ الإرسال..." data-ok="شكراً لك — تم استلام رسالتك." data-err="تعذّر الإرسال حالياً، يرجى المحاولة لاحقاً.">
-        <input type="hidden" name="_subject" value="Robos.ae Arabic contact submission">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <input type="hidden" name="access_key" value="cd554eef-a021-4449-85c1-b8b4f5ebd660"><input type="hidden" name="from_name" value="Robos.ae Editorial Team"><input type="hidden" name="subject" value="New message via robos.ae">
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
         <label>الاسم<input type="text" name="name" required></label>
         <label>البريد الإلكتروني<input type="email" name="email" required></label>
         <label>الموضوع<select name="topic">
@@ -115,7 +114,7 @@
     e.preventDefault();
     var fd = new FormData(f);
     st.textContent = f.dataset.sending || 'Sending...';
-    fetch('https://formsubmit.co/ajax/4473c1bc1128b8ed6e45355e2a83ff1a', {
+    fetch('https://api.web3forms.com/submit', {
       method: 'POST',
       headers: { 'Accept': 'application/json' },
       body: fd
